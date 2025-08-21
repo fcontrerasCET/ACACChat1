@@ -94,8 +94,18 @@
       &copy; Sunset Learning Institute | <a href="https://www.sunsetlearning.com" target="_blank">sunsetlearning.com</a>
     </footer>
 
-    <!-- Put Chat Widget 1 Line Below -->
-    
-    <!-- Chat Widget Above -->
+<script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://student7fc.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', 'ef45e272-1829-42ac-a951-bf8eae9117d0');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIaFg3VVJ2dFRXb2IrUUdndUkvUzRJMnRnQ1NJL3Erc1JKT0lFQ3lCQlNlUEFHaHlVR21YV0FxL0tDblNpS0w0UGNBQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNMERUTFU5b2lLT1FndUdMTUFnRVFnQ3N4bklUSHNHbVpnL2Z2czU2WkVIWFRZV1VqRXRKZzJLU3h0S21CZE15Nit0Ym1NYk1BdTdRL3JyWEU6OmRabUxWUEdNWlZaVm10VGVTSERFRU5pOW02eUYrZmxHNVNya2Vta09XVlZLN3lpRldKYkVQWnlSWlR5NnpXKytmbWFOZ1hVQWNCTHVMaTRmeXpRbkJleXRNSVZXbHJMNm9qNDZtTFNUVUZOT2VuWUUxU2djMUJmUnIybFo2aHVtMCtia0N5bTltMktWdTFkVUtTd1FyQ0xVdjVvQXppST0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
   </body>
 </html>
